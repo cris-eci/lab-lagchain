@@ -67,19 +67,20 @@ curl -fsSL https://ollama.ai/install.sh | sh
 # macOS (via Homebrew)
 brew install ollama
 ```
+![ollama installation](imgs/ollama-download.png)
 
 ### 2. Pull a model
 
 ```bash
 ollama pull llama3.2
 ```
+![Pulling the model](imgs/pulling-the-model.png)
 
 ### 3. Start Ollama (if not running as a service)
-
 ```bash
 ollama serve
 ```
-
+![ollama-service](imgs/ollama-service.jpg)
 ### 4. Clone the repository and install dependencies
 
 ```bash
@@ -94,7 +95,7 @@ source venv/bin/activate  # Linux/macOS
 # Install dependencies
 pip install -r requirements.txt
 ```
-
+![installing dependencies](imgs/dependencies.png)
 ### 5. (Optional) Configure environment variables
 
 ```bash
@@ -131,7 +132,7 @@ It's always sunny in San Francisco!
 ================================== Ai Message ==================================
 The weather in San Francisco is sunny!
 ```
-
+![basic agent example](imgs/basic-agent-example.png)
 ### Real-World Agent (Advanced)
 
 A practical weather forecasting agent with:
@@ -174,7 +175,9 @@ User: Thank you!
 ================================== Ai Message ==================================
 You're "thund-erfully" welcome! Have a "sun-sational" day!
 ```
-
+![real-world-agent-example](imgs/real-world-agent-1.png)
+![real-world-agent-example](imgs/real-world-agent-2.png)
+![real-world-agent-example](imgs/real-world-agent-3.png)
 ## Key Concepts Demonstrated
 
 1. **Tool Creation**: Using `@tool` decorator to create callable functions for the agent
