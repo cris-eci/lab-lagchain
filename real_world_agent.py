@@ -16,6 +16,10 @@ from langchain_core.tools import tool
 from langgraph.prebuilt import create_react_agent
 from langgraph.checkpoint.memory import InMemorySaver
 
+# ---- CHANGE THIS if your machine is slow or has <8GB RAM ----
+# Options: "llama3.2" (3B, better quality) or "llama3.2:1b" (faster, less RAM)
+MODEL_NAME = "llama3.2"
+
 
 # ============================================================
 # Step 1: Define the system prompt
@@ -64,7 +68,7 @@ def get_user_location() -> str:
 # Make sure Ollama is running and the model is pulled:
 #   ollama pull llama3.2
 model = ChatOllama(
-    model="llama3.2",
+    model=MODEL_NAME,
     temperature=0.5,
 )
 

@@ -11,6 +11,10 @@ from langchain_ollama import ChatOllama
 from langchain_core.tools import tool
 from langgraph.prebuilt import create_react_agent
 
+# ---- CHANGE THIS if your machine is slow or has <8GB RAM ----
+# Options: "llama3.2" (3B, better quality) or "llama3.2:1b" (faster, less RAM)
+MODEL_NAME = "llama3.2"
+
 
 # --- Define a simple tool ---
 @tool
@@ -22,7 +26,7 @@ def get_weather(city: str) -> str:
 # --- Initialize model (Ollama - free, runs locally) ---
 # Make sure Ollama is running and the model is pulled:
 #   ollama pull llama3.2
-model = ChatOllama(model="llama3.2", temperature=0)
+model = ChatOllama(model=MODEL_NAME, temperature=0)
 
 # --- Create the agent ---
 agent = create_react_agent(
