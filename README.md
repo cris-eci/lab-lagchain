@@ -84,7 +84,7 @@ ollama serve
 ### 4. Clone the repository and install dependencies
 
 ```bash
-git clone https://github.com/<your-username>/lab-langchain-llm-chain.git
+git clone https://github.com/cris-eci/lab-langchain-llm-chain.git
 cd lab-langchain-llm-chain
 
 # Create and activate virtual environment
